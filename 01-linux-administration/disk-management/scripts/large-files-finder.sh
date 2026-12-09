@@ -19,7 +19,7 @@ Size="${2:-100M}"
 # $#	Number of arguments
 ###
 
-if [[ ! -d "$Directory"]]; then
+if [[ ! -d "$Directory" ]]; then
     echo "Error: Directory does not exist: $Directory"
     exit 1
 fi
